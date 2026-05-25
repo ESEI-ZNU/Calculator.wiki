@@ -37,6 +37,7 @@ calculator
 ### Класи пакету `calculator`
 ```text
 Main.java
+Menu.java
 ExpressionParser.java
 Number.java
 PostfixEvaluator.java
@@ -136,6 +137,27 @@ public static String convertDecimalToHex(int number)
 public static double evaluate(String postfix)
 ```
 Обчислює значення постфіксного виразу та повертає результат.
+
+## 2.5. Клас `Menu`
+
+Відповідає за відображення головного меню програми та вибір режиму роботи.
+
+### Методи
+
+```java
+public void showMenu(int choice)
+```
+
+Виконує обробку вибору пункту меню користувача.
+
+### Пункти меню
+
+```text
+1 — Обчислення математичного виразу
+2 — Конвертація числа з 10-кової у 2-кову систему
+3 — Конвертація числа з 10-кової у 16-кову систему
+4 — Вихід із програми
+```
 
 ---
 
