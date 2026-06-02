@@ -115,10 +115,6 @@ private static int getPrecedence(char op)
 
 ### Методи
 
-```java
-public static int fromBinaryString(String binary)
-```
-Перетворює число з двійкової системи числення в десяткову.
 
 ```java
 public static String convertDecimalToBinary(int number)
